@@ -41,7 +41,8 @@
       "https://scholar.google.com/citations?user=L1UGvdQAAAAJ",
       "https://github.com/arboulahdour",
       "https://www.linkedin.com/in/abderrahmane-boulahdour-462165169",
-      "https://orcid.org/0009-0008-2963-0563"
+      "https://orcid.org/0009-0008-2963-0563",
+      "https://dblp.org/pid/392/7026.html"
     ]
   }
   </script>
@@ -64,6 +65,7 @@
       --badge-text: #ffffff;
       --row-hover: #fafafa;
       --img-shadow: 0 6px 16px rgba(0,0,0,.22), 0 2px 4px rgba(0,0,0,.10);
+      --scroll-thumb: #c9c9cf;
     }
     :root[data-theme="dark"] {
       --bg: #1c1c1d;
@@ -76,6 +78,7 @@
       --badge-text: #ffffff;
       --row-hover: #252527;
       --img-shadow: 0 2px 8px rgba(0,0,0,.45);
+      --scroll-thumb: #4a4a4f;
     }
 
     * { box-sizing: border-box; }
@@ -161,7 +164,16 @@
     table.timeline .sub { color: var(--muted); font-size: .95rem; }
     table.timeline .role { font-style: italic; }
     table.timeline ul { margin: 4px 0 0; padding-left: 18px; color: var(--muted); font-size: .93rem; }
-    .news-scroll { max-height: 340px; overflow-y: auto; }
+    .news-scroll { max-height: 340px; overflow-y: auto; padding-right: 6px; scrollbar-width: thin; scrollbar-color: var(--accent) transparent; }
+
+    /* ---------- Scrollbars (themed, thin, rounded) ---------- */
+    html { scrollbar-width: thin; scrollbar-color: var(--scroll-thumb) var(--bg); }
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: var(--scroll-thumb); border-radius: 8px; border: 2px solid transparent; background-clip: padding-box; }
+    ::-webkit-scrollbar-thumb:hover { background: var(--accent); background-clip: padding-box; }
+    .news-scroll::-webkit-scrollbar-thumb { background: var(--accent); background-clip: padding-box; opacity: .8; }
+    .news-scroll::-webkit-scrollbar-track { background: var(--row-hover); border-radius: 8px; }
 
     /* ---------- Publications ---------- */
     .pub-note { color: var(--muted); font-size: .9rem; margin: -4px 0 10px; }
@@ -325,6 +337,8 @@
       <div class="social">
         <a href="mailto:abderrahmane.boulahdour@uqtr.ca" title="Email"><svg class="icon" viewBox="0 0 640 640" aria-hidden="true" focusable="false"><path fill="currentColor" d="M112 128C85.5 128 64 149.5 64 176C64 191.1 71.1 205.3 83.2 214.4L291.2 370.4C308.3 383.2 331.7 383.2 348.8 370.4L556.8 214.4C568.9 205.3 576 191.1 576 176C576 149.5 554.5 128 528 128L112 128zM64 260L64 448C64 483.3 92.7 512 128 512L512 512C547.3 512 576 483.3 576 448L576 260L377.6 408.8C343.5 434.4 296.5 434.4 262.4 408.8L64 260z"/></svg></a>
         <a href="https://scholar.google.com/citations?user=L1UGvdQAAAAJ&hl=en" target="_blank" title="Google Scholar"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg></a>
+        <a href="https://orcid.org/0009-0008-2963-0563" target="_blank" title="ORCID"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zM7.369 4.378c.525 0 .947.431.947.947s-.422.947-.947.947a.95.95 0 0 1-.947-.947c0-.525.422-.947.947-.947zm-.722 3.038h1.444v10.041H6.647V7.416zm3.562 0h3.9c3.712 0 5.344 2.653 5.344 5.025 0 2.578-2.016 5.025-5.325 5.025h-3.919V7.416zm1.444 1.303v7.444h2.297c3.272 0 4.022-2.484 4.022-3.722 0-2.016-1.284-3.722-4.097-3.722h-2.222z"/></svg></a>
+        <a href="https://dblp.org/pid/392/7026.html" target="_blank" title="dblp"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M3.075.002c-.096.013-.154.092-.094.31L4.97 7.73 3.1 8.6s-.56.26-.4.85l2.45 9.159s.16.59.72.33l6.169-2.869 1.3-.61s.52-.24.42-.79l-.01-.06-1.13-4.22-.658-2.45-.672-2.49v-.04s-.16-.59-.84-1L3.5.141s-.265-.16-.425-.139zM18.324 5.03a.724.724 0 0 0-.193.06l-5.602 2.6.862 3.2 1.09 4.08.01.06c.05.47-.411.79-.411.79l-1.88.87.5 1.89.04.1c.07.17.28.6.81.91l6.95 4.269s.68.41.52-.17l-1.981-7.4 1.861-.86s.56-.26.4-.85L18.85 5.42s-.116-.452-.526-.39z"/></svg></a>
         <a href="https://github.com/arboulahdour" target="_blank" title="GitHub"><svg class="icon" viewBox="0 0 640 640" aria-hidden="true" focusable="false"><path fill="currentColor" d="M280.5 426.5C214.5 418.5 168 371 168 309.5C168 284.5 177 257.5 192 239.5C185.5 223 186.5 188 194 173.5C214 171 241 181.5 257 196C276 190 296 187 320.5 187C345 187 365 190 383 195.5C398.5 181.5 426 171 446 173.5C453 187 454 222 447.5 239C463.5 258 472 283.5 472 309.5C472 371 425.5 417.5 358.5 426C375.5 437 387 461 387 488.5L387 540.5C387 555.5 399.5 564 414.5 558C505 523.5 576 433 576 321C576 179.5 461 64 319.5 64C178 64 64 179.5 64 321C64 432 134.5 524 229.5 558.5C243 563.5 256 554.5 256 541L256 501C249 504 240 506 232 506C199 506 179.5 488 165.5 454.5C160 441 154 433 142.5 431.5C136.5 431 134.5 428.5 134.5 425.5C134.5 419.5 144.5 415 154.5 415C169 415 181.5 424 194.5 442.5C204.5 457 215 463.5 227.5 463.5C240 463.5 248 459 259.5 447.5C268 439 274.5 431.5 280.5 426.5z"/></svg></a>
         <a href="https://www.linkedin.com/in/abderrahmane-boulahdour-462165169" target="_blank" title="LinkedIn"><svg class="icon" viewBox="0 0 640 640" aria-hidden="true" focusable="false"><path fill="currentColor" d="M512 96L127.9 96C110.3 96 96 110.5 96 128.3L96 511.7C96 529.5 110.3 544 127.9 544L512 544C529.6 544 544 529.5 544 511.7L544 128.3C544 110.5 529.6 96 512 96zM231.4 480L165 480L165 266.2L231.5 266.2L231.5 480L231.4 480zM198.2 160C219.5 160 236.7 177.2 236.7 198.5C236.7 219.8 219.5 237 198.2 237C176.9 237 159.7 219.8 159.7 198.5C159.7 177.2 176.9 160 198.2 160zM480.3 480L413.9 480L413.9 376C413.9 351.2 413.4 319.3 379.4 319.3C344.8 319.3 339.5 346.3 339.5 374.2L339.5 480L273.1 480L273.1 266.2L336.8 266.2L336.8 295.4L337.7 295.4C346.6 278.6 368.3 260.9 400.6 260.9C467.8 260.9 480.3 305.2 480.3 362.8L480.3 480z"/></svg></a>
         <a href="https://www.credly.com/users/abderrahmane-boulahdour" target="_blank" title="Credly certifications"><svg class="icon" viewBox="0 0 640 640" aria-hidden="true" focusable="false"><path fill="currentColor" d="M271.2 56C265.1 49.8 256.2 47.3 247.8 49.6C239.4 51.9 232.9 58.4 230.8 66.8L215.5 127C214.4 131.4 209.9 134 205.6 132.7L145.8 115.9C137.4 113.5 128.4 115.9 122.3 122C116.2 128.1 113.8 137.1 116.2 145.5L133.1 205.3C134.3 209.6 131.7 214.1 127.4 215.2L67.1 230.5C58.7 232.6 52.1 239.2 49.8 247.6C47.5 256 50 264.9 56.2 271L100.7 314.3C103.9 317.4 103.9 322.6 100.7 325.8L56.3 369.1C50.1 375.2 47.6 384.1 49.9 392.5C52.2 400.9 58.8 407.4 67.2 409.6L127.4 424.9C131.8 426 134.4 430.5 133.1 434.8L116.2 494.5C113.8 502.9 116.2 511.9 122.3 518C128.4 524.1 137.4 526.5 145.8 524.1L205.6 507.2C209.9 506 214.4 508.6 215.5 512.9L230.8 573.1C232.9 581.5 239.5 588.1 247.9 590.4C256.3 592.7 265.2 590.2 271.3 584L314.6 539.5C317.7 536.3 322.9 536.3 326.1 539.5L369.3 584C375.4 590.2 384.3 592.7 392.7 590.4C401.1 588.1 407.6 581.5 409.8 573.1L425.1 513C426.2 508.6 430.7 506 435 507.3L494.8 524.2C503.2 526.6 512.2 524.2 518.3 518.1C524.4 512 526.8 503 524.4 494.6L507.5 434.8C506.3 430.5 508.9 426 513.2 424.9L573.4 409.6C581.8 407.5 588.4 400.9 590.7 392.5C593 384.1 590.5 375.1 584.3 369.1L539.8 325.8C536.6 322.7 536.6 317.5 539.8 314.3L584.3 271C590.5 264.9 593 256 590.7 247.6C588.4 239.2 581.8 232.7 573.4 230.5L513.2 215.2C508.8 214.1 506.2 209.6 507.5 205.3L524.4 145.5C526.8 137.1 524.4 128.1 518.3 122C512.2 115.9 503.2 113.5 494.8 115.9L435 132.8C430.7 134 426.2 131.4 425.1 127.1L409.8 66.8C407.7 58.4 401.1 51.8 392.7 49.5C384.3 47.2 375.4 49.7 369.3 55.9L326 100.5C322.9 103.7 317.7 103.7 314.5 100.5L271.2 56z"/></svg></a>
@@ -470,9 +484,8 @@
           <div class="pub-body">
             <span class="pub-title">Comparative Evaluation of CBS and ATS Traffic Shaping in Zone-Based In-Vehicle TSN: An End-to-End Delay and Network Calculus Analysis</span>
             <span class="pub-authors"><span class="me">Abderrahmane Boulahdour</span>, Miloud Bagaa, Messaoud Ahmed Ouameur, Adlen Ksentini, Daniel Massicotte</span>
-            <span class="pub-venue">Journal of Network and Systems Management (JNSM), 2026 · Accepted</span>
-            <div class="pub-links"><button class="abs-btn">Abstract</button></div>
-            <div class="abstract">The modern automotive industry faces growing communication challenges driven by the increasing density of Electronic Control Units (ECUs) required for Advanced Driver Assistance Systems (ADAS), infotainment, and autonomous driving. In-vehicle networks (IVNs) are therefore transitioning toward Ethernet with Time-Sensitive Networking (TSN) as a unified backbone, enabling Vehicle-to-Everything (V2X) services built on 5G connectivity. However, conventional TSN synchronous operation becomes increasingly impractical in large-scale automotive environments. This paper investigates the integration of the Credit-Based Shaper (CBS) under synchronization and the Asynchronous Traffic Shaper (ATS) within a zone-based IVN architecture connected to a 5G V2X interface. A formal E2E delay analysis is developed, decomposing the delay into propagation and device-level components, and complemented by analytical worst-case delay bounds derived via network calculus to provide deterministic per-stream guarantees for both mechanisms. The evaluation is conducted under both store-and-forward (S&amp;F) and cut-through (CT) switching modes using realistic in-vehicle traffic profiles. Results show that ATS delivers comparable E2E delay performance to CBS while operating fully asynchronously, positioning it as a scalable and practical alternative for next-generation zone-based IVN deployments.</div>
+            <span class="pub-venue">Journal of Network and Systems Management (JNSM), 2026</span>
+            <div class="pub-links"><a href="https://link.springer.com/article/10.1007/s10922-026-10119-5" target="_blank">Paper</a></div>
           </div>
         </li>
         <li>
@@ -574,8 +587,9 @@
           <h4>Professional Service</h4>
           <ul>
             <li>TPC Member, IEEE ICC 2026 – IoT &amp; Sensor Networks Symposium</li>
-            <li>TPC Member, IEEE ICC 2027 (upcoming)</li>
+            <li>TPC Member, IEEE ICC 2027 – IoT &amp; Sensor Networks Symposium</li>
             <li>Reviewer, IEEE Transactions on Network and Service Management (TNSM), 2025 – 2026</li>
+            <li>Reviewer, IEEE Network Magazine, 2026 – 2027</li>
           </ul>
         </div>
         <div>
@@ -639,6 +653,8 @@
     <div class="social">
       <a href="mailto:abderrahmane.boulahdour@uqtr.ca" title="Email"><svg class="icon" viewBox="0 0 640 640" aria-hidden="true" focusable="false"><path fill="currentColor" d="M112 128C85.5 128 64 149.5 64 176C64 191.1 71.1 205.3 83.2 214.4L291.2 370.4C308.3 383.2 331.7 383.2 348.8 370.4L556.8 214.4C568.9 205.3 576 191.1 576 176C576 149.5 554.5 128 528 128L112 128zM64 260L64 448C64 483.3 92.7 512 128 512L512 512C547.3 512 576 483.3 576 448L576 260L377.6 408.8C343.5 434.4 296.5 434.4 262.4 408.8L64 260z"/></svg></a>
       <a href="https://scholar.google.com/citations?user=L1UGvdQAAAAJ&hl=en" target="_blank" title="Google Scholar"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg></a>
+      <a href="https://orcid.org/0009-0008-2963-0563" target="_blank" title="ORCID"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zM7.369 4.378c.525 0 .947.431.947.947s-.422.947-.947.947a.95.95 0 0 1-.947-.947c0-.525.422-.947.947-.947zm-.722 3.038h1.444v10.041H6.647V7.416zm3.562 0h3.9c3.712 0 5.344 2.653 5.344 5.025 0 2.578-2.016 5.025-5.325 5.025h-3.919V7.416zm1.444 1.303v7.444h2.297c3.272 0 4.022-2.484 4.022-3.722 0-2.016-1.284-3.722-4.097-3.722h-2.222z"/></svg></a>
+      <a href="https://dblp.org/pid/392/7026.html" target="_blank" title="dblp"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M3.075.002c-.096.013-.154.092-.094.31L4.97 7.73 3.1 8.6s-.56.26-.4.85l2.45 9.159s.16.59.72.33l6.169-2.869 1.3-.61s.52-.24.42-.79l-.01-.06-1.13-4.22-.658-2.45-.672-2.49v-.04s-.16-.59-.84-1L3.5.141s-.265-.16-.425-.139zM18.324 5.03a.724.724 0 0 0-.193.06l-5.602 2.6.862 3.2 1.09 4.08.01.06c.05.47-.411.79-.411.79l-1.88.87.5 1.89.04.1c.07.17.28.6.81.91l6.95 4.269s.68.41.52-.17l-1.981-7.4 1.861-.86s.56-.26.4-.85L18.85 5.42s-.116-.452-.526-.39z"/></svg></a>
       <a href="https://github.com/arboulahdour" target="_blank" title="GitHub"><svg class="icon" viewBox="0 0 640 640" aria-hidden="true" focusable="false"><path fill="currentColor" d="M280.5 426.5C214.5 418.5 168 371 168 309.5C168 284.5 177 257.5 192 239.5C185.5 223 186.5 188 194 173.5C214 171 241 181.5 257 196C276 190 296 187 320.5 187C345 187 365 190 383 195.5C398.5 181.5 426 171 446 173.5C453 187 454 222 447.5 239C463.5 258 472 283.5 472 309.5C472 371 425.5 417.5 358.5 426C375.5 437 387 461 387 488.5L387 540.5C387 555.5 399.5 564 414.5 558C505 523.5 576 433 576 321C576 179.5 461 64 319.5 64C178 64 64 179.5 64 321C64 432 134.5 524 229.5 558.5C243 563.5 256 554.5 256 541L256 501C249 504 240 506 232 506C199 506 179.5 488 165.5 454.5C160 441 154 433 142.5 431.5C136.5 431 134.5 428.5 134.5 425.5C134.5 419.5 144.5 415 154.5 415C169 415 181.5 424 194.5 442.5C204.5 457 215 463.5 227.5 463.5C240 463.5 248 459 259.5 447.5C268 439 274.5 431.5 280.5 426.5z"/></svg></a>
       <a href="https://www.linkedin.com/in/abderrahmane-boulahdour-462165169" target="_blank" title="LinkedIn"><svg class="icon" viewBox="0 0 640 640" aria-hidden="true" focusable="false"><path fill="currentColor" d="M512 96L127.9 96C110.3 96 96 110.5 96 128.3L96 511.7C96 529.5 110.3 544 127.9 544L512 544C529.6 544 544 529.5 544 511.7L544 128.3C544 110.5 529.6 96 512 96zM231.4 480L165 480L165 266.2L231.5 266.2L231.5 480L231.4 480zM198.2 160C219.5 160 236.7 177.2 236.7 198.5C236.7 219.8 219.5 237 198.2 237C176.9 237 159.7 219.8 159.7 198.5C159.7 177.2 176.9 160 198.2 160zM480.3 480L413.9 480L413.9 376C413.9 351.2 413.4 319.3 379.4 319.3C344.8 319.3 339.5 346.3 339.5 374.2L339.5 480L273.1 480L273.1 266.2L336.8 266.2L336.8 295.4L337.7 295.4C346.6 278.6 368.3 260.9 400.6 260.9C467.8 260.9 480.3 305.2 480.3 362.8L480.3 480z"/></svg></a>
     </div>
